@@ -1,0 +1,11 @@
+# Python gereksinimleri
+__pycache__/
+*.pyc
+*.log
+
+# Streamlit ve Python sanal ortamları
+venv/
+.venv/
+
+# Streamlit'in GİZLİ API anahtar dosyası - ASLA YÜKLENMEMELİDİR!
+.streamlit/secrets.toml
