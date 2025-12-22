@@ -38,3 +38,16 @@ Seçilen para birimlerinin geçmişe dönük performansını görselleştirir. A
 2. **Gerekli kütüphaneleri yükleyin:**
    ```bash
    pip install -r requirements.txt
+
+3. **API Anahtarını Yapılandırın: `.streamlit/secrets.toml` dosyasını oluşturun ve API anahtarınızı ekleyin:**
+   ```bash
+   CURRENCYFREAKS_API_KEY = "SİZİN_API_ANAHTARINIZ"
+
+4. **Uygulamayı çalıştırın:**
+   ```bash
+   streamlit run converter.py
+
+## 🔒 Güvenlik Notu
+Bu uygulama, API anahtarını doğrudan kod içinde barındırmaz. GitHub'a yüklerken `.gitignore` dosyası sayesinde `secrets.toml` dosyanız korunur.
+
+## ⭐ Bu projeyi beğendiyseniz yıldız vermeyi unutmayın!
